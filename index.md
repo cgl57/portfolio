@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a Materials Science and Engineering Student at Cornell. I am currently working on 2D Covalent Organic Framework (COF) synthesis research in Yu Zhong's group. I am looking for materials science research positions and R&D internships.

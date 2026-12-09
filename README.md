@@ -64,7 +64,7 @@ Change `title` and `name` in `_config.yml` to your actual name. Your name is tak
 ### Homepage
 - In `_config.yml`, replace `description` with one line about yourself. It appears under your name at the top of your home page.
 - In `index.md`, replace the placeholder text with a short introduction to yourself.
-- Replace `assets/images/profile-pic.jpg` with a portrait of yourself.
+- Replace `assets/images/profile-pic.png` with a portrait of yourself.
 
 ### Projects
 
